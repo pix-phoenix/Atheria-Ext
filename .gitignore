@@ -1,0 +1,6 @@
+bin/
+obj/
+*.key
+*.pem
+userdata/
+.DS_Store
