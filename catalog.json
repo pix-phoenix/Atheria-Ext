@@ -1,1 +1,17 @@
-{"schemaVersion":1,"extensions":[]}
+{
+  "schemaVersion": 1,
+  "extensions": [
+    {
+      "id": "phoenix.ext.hellotest",
+      "name": "Phoenix.Ext.HelloTest-v0.1.0",
+      "version": "0.1.0",
+      "minHostVersion": "0.1.0",
+      "description": "A lightweight starter extension for verifying that extensions work properly in Atheria Browser.",
+      "downloadUrl": "https://github.com/pix-phoenix/Atheria-Ext/releases/download/phoenix.ext.hellotest-v0.1.0/phoenix.ext.hellotest-v0.1.0-verified.zip",
+      "sha256": "310ff458f0c281927335b76296873ad86a4d2dfe93377bacb8087086e221622f",
+      "trustTier": "StoreVerified",
+      "updatedUtc": "2026-12-21T19:19:25.9243840\u002B00:00"
+    }
+  ],
+  "updatedUtc": "2026-12-21T19:19:25.9241820\u002B00:00"
+}
