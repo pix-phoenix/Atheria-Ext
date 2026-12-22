@@ -35,7 +35,19 @@
       "trustTier": "StoreVerified",
       "sourceVisibility": "open-source",
       "updatedUtc": "2026-12-22T17:34:40.2368760\u002B00:00"
+    },
+    {
+      "id": "phoenix.ext.mediasummarizer",
+      "name": "Atheria Summarizer",
+      "version": "0.1.0",
+      "minHostVersion": "0.7.1",
+      "description": "100% local, zero-network summarizer for long documentation, articles, and timestamped video transcripts (YouTube/WebVTT/SRT) with bulleted summaries, key takeaways, and interactive follow-up Q\u0026A.",
+      "downloadUrl": "https://github.com/pix-phoenix/Atheria-Ext/releases/download/untagged-307c46d2a66574c34212/phoenix.ext.mediasummarizer-v0.1.0-verified.zip",
+      "sha256": "bfc98d7617964f2a7d25a224c398ef885eb242cf748dba3ca49db363b7238bac",
+      "trustTier": "StoreVerified",
+      "sourceVisibility": "open-source",
+      "updatedUtc": "2026-12-22T17:34:52.8948490\u002B00:00"
     }
   ],
-  "updatedUtc": "2026-12-22T17:34:40.2367880\u002B00:00"
+  "updatedUtc": "2026-12-22T17:34:52.8947500\u002B00:00"
 }
