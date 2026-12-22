@@ -23,7 +23,19 @@
       "trustTier": "StoreVerified",
       "sourceVisibility": "open-source",
       "updatedUtc": "2026-12-22T17:34:30.8814410\u002B00:00"
+    },
+    {
+      "id": "phoenix.ext.quicknotes",
+      "name": "Quick Notes",
+      "version": "0.4.0",
+      "minHostVersion": "0.1.0",
+      "description": "",
+      "downloadUrl": "https://github.com/pix-phoenix/Atheria-Ext/releases/download/untagged-c2f7cdefbe6a7b3b0d0d/phoenix.ext.quicknotes-v0.4.0-verified.zip",
+      "sha256": "33be7ced1e4d625ad5f69d37e3c167fff24191d11285464738de4b87b119a205",
+      "trustTier": "StoreVerified",
+      "sourceVisibility": "open-source",
+      "updatedUtc": "2026-12-22T17:34:40.2368760\u002B00:00"
     }
   ],
-  "updatedUtc": "2026-12-22T17:34:30.8813210\u002B00:00"
+  "updatedUtc": "2026-12-22T17:34:40.2367880\u002B00:00"
 }
