@@ -18,12 +18,12 @@
       "version": "0.2.0",
       "minHostVersion": "0.1.0",
       "description": "Listen to web pages and PDFs out loud with natural offline voices, quick spoken summaries, and flexible playback controls.",
-      "downloadUrl": "https://github.com/pix-phoenix/Atheria-Ext/releases/download/untagged-cb6d10581d507d3b0925/phoenix.ext.readaloud.extended-v0.2.0-verified.zip",
+      "downloadUrl": "https://github.com/pix-phoenix/Atheria-Ext/releases/download/phoenix.ext.readaloud.extended-v0.2.0/phoenix.ext.readaloud.extended-v0.2.0-verified.zip",
       "sha256": "378e7d99f56a982a96fd3b9128d5452619723261bf315f8d43bf40546191ff0c",
       "trustTier": "StoreVerified",
       "sourceVisibility": "open-source",
-      "updatedUtc": "2026-12-22T02:59:03.0882540\u002B00:00"
+      "updatedUtc": "2026-12-22T03:01:07.1080030\u002B00:00"
     }
   ],
-  "updatedUtc": "2026-12-22T02:59:03.0882290\u002B00:00"
+  "updatedUtc": "2026-12-22T03:01:07.1079700\u002B00:00"
 }
