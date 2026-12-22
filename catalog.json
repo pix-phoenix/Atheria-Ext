@@ -14,16 +14,16 @@
     },
     {
       "id": "phoenix.ext.readaloud.extended",
-      "name": "Phoenix.Ext.ReadAloudExtended-v0.2.2",
+      "name": "Read Aloud Extended",
       "version": "0.2.2",
-      "minHostVersion": "0.1.0",
-      "description": "Listen to web pages and PDFs out loud with natural offline voices, quick spoken summaries, and flexible playback controls.",
+      "minHostVersion": "0.6.0",
+      "description": "Listen to webpages and PDFs in Atheria Browser with natural-sounding offline voices, live word-by-word highlighting, offline article summaries, and audio downloads.",
       "downloadUrl": "https://github.com/pix-phoenix/Atheria-Ext/releases/download/phoenix.ext.readaloud.extended-v0.2.2/phoenix.ext.readaloud.extended-v0.2.2-verified.zip",
-      "sha256": "84920bed2d86b42999b2db0399bc723ec4e9fd2bf1b64a66500fd177d270630f",
+      "sha256": "343d994959184cc68397e602518e134102e40c09c90f4ba968d7ae4a70e4b79c",
       "trustTier": "StoreVerified",
       "sourceVisibility": "open-source",
-      "updatedUtc": "2026-12-22T05:40:50.9638370\u002B00:00"
+      "updatedUtc": "2026-12-22T17:34:30.8814410\u002B00:00"
     }
   ],
-  "updatedUtc": "2026-12-22T05:40:50.9637980\u002B00:00"
+  "updatedUtc": "2026-12-22T17:34:30.8813210\u002B00:00"
 }
