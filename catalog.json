@@ -51,15 +51,15 @@
     {
       "id": "phoenix.ext.atheriawrite",
       "name": "Atheria Write",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "minHostVersion": "0.7.1",
       "description": "",
-      "downloadUrl": "https://github.com/pix-phoenix/Atheria-Ext/releases/download/untagged-c26b2fed8e4eaf442afe/phoenix.ext.atheriawrite-v0.1.0-verified.zip",
-      "sha256": "82d372ce6caa49e55575c014e6a7f9d819a03555859b06dac93e03c8eb5df981",
+      "downloadUrl": "https://github.com/pix-phoenix/Atheria-Ext/releases/download/phoenix.ext.atheriawrite-v0.2.0/phoenix.ext.atheriawrite-v0.2.0-verified.zip",
+      "sha256": "993e1bc607798b6ace7436f3a0ebf0b4d52ca1ac401bcf373e52a4e174ab0e48",
       "trustTier": "StoreVerified",
       "sourceVisibility": "open-source",
-      "updatedUtc": "2026-12-23T16:05:39.9620070\u002B00:00"
+      "updatedUtc": "2026-12-23T16:10:33.9753970\u002B00:00"
     }
   ],
-  "updatedUtc": "2026-12-23T16:05:39.9619290\u002B00:00"
+  "updatedUtc": "2026-12-23T16:10:33.9753600\u002B00:00"
 }
