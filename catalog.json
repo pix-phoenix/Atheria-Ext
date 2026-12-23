@@ -53,13 +53,13 @@
       "name": "Atheria Write",
       "version": "0.2.0",
       "minHostVersion": "0.7.1",
-      "description": "",
+      "description": "Grammarly-style 100% local, zero-network inline writing assistant: checks active webpage text inputs after a configurable delay with colored underlines, hover/right-click single-word Fix, floating Fix Sentence \u0026 Fix All buttons, and a settings-only popup.",
       "downloadUrl": "https://github.com/pix-phoenix/Atheria-Ext/releases/download/phoenix.ext.atheriawrite-v0.2.0/phoenix.ext.atheriawrite-v0.2.0-verified.zip",
-      "sha256": "993e1bc607798b6ace7436f3a0ebf0b4d52ca1ac401bcf373e52a4e174ab0e48",
+      "sha256": "5a67d244990097d76215c3e819c50b0c785f8081e93856088256724843a196ee",
       "trustTier": "StoreVerified",
       "sourceVisibility": "open-source",
-      "updatedUtc": "2026-12-23T16:10:33.9753970\u002B00:00"
+      "updatedUtc": "2026-12-23T16:24:33.7789100\u002B00:00"
     }
   ],
-  "updatedUtc": "2026-12-23T16:10:33.9753600\u002B00:00"
+  "updatedUtc": "2026-12-23T16:24:33.7788620\u002B00:00"
 }
