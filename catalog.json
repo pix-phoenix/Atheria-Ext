@@ -53,13 +53,13 @@
       "name": "Atheria Write",
       "version": "0.1.0",
       "minHostVersion": "0.7.1",
-      "description": "100% local, zero-network writing assistant providing real-time grammar \u0026 spelling fixes, punctuation polish, sentence restructuring, readability scoring, and 6 tone presets inside a draggable floating editor.",
+      "description": "",
       "downloadUrl": "https://github.com/pix-phoenix/Atheria-Ext/releases/download/untagged-c26b2fed8e4eaf442afe/phoenix.ext.atheriawrite-v0.1.0-verified.zip",
-      "sha256": "ecebb018312aee4a64b016da62d512bb24bdf5751eb57aac5a6895bc6b7b4977",
+      "sha256": "82d372ce6caa49e55575c014e6a7f9d819a03555859b06dac93e03c8eb5df981",
       "trustTier": "StoreVerified",
       "sourceVisibility": "open-source",
-      "updatedUtc": "2026-12-22T17:35:04.5697280\u002B00:00"
+      "updatedUtc": "2026-12-23T16:05:39.9620070\u002B00:00"
     }
   ],
-  "updatedUtc": "2026-12-22T17:35:04.5696590\u002B00:00"
+  "updatedUtc": "2026-12-23T16:05:39.9619290\u002B00:00"
 }
